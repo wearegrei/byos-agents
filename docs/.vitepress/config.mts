@@ -24,9 +24,12 @@ export default defineConfig({
       "link",
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,750&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap",
       },
     ],
+    // GREI brand: dark tile below 32 px, night-surface as the theme colour.
+    ["link", { rel: "icon", type: "image/svg+xml", href: `${base}brand/grei-tile-dark.svg` }],
+    ["meta", { name: "theme-color", content: "#141019" }],
     ["meta", { name: "author", content: "Francisco Garofalo Jerez" }],
     ["meta", { property: "article:author", content: "Francisco Garofalo Jerez" }],
     ["meta", { property: "og:type", content: "article" }],
@@ -38,6 +41,8 @@ export default defineConfig({
     theme: { light: "github-light", dark: "github-dark" },
   },
   themeConfig: {
+    // Wordmark in headers, per the GREI logo guidelines.
+    logo: { light: "/brand/grei-wordmark-ink.svg", dark: "/brand/grei-wordmark-white.svg", alt: "GREI" },
     nav: [
       { text: "Guide", link: "/what-is-byos" },
       { text: "Custom tools", link: "/custom-tools" },
@@ -79,6 +84,10 @@ export default defineConfig({
       },
       socialLinks: [{ icon: "github", link: `https://github.com/${repo}` }],
     }),
-    footer: { message: "Released under the MIT License.", copyright: "Written by Francisco Garofalo Jerez" },
+    // Horizontal lockup in footers, per the GREI logo guidelines.
+    footer: {
+      message: `<span class="grei-lockup"><img class="light-only" src="${base}brand/grei-lockup-horizontal-light.svg" alt="GREI"><img class="dark-only" src="${base}brand/grei-lockup-horizontal-dark.svg" alt="GREI"></span>Released under the MIT License.`,
+      copyright: "Written by Francisco Garofalo Jerez",
+    },
   },
 });

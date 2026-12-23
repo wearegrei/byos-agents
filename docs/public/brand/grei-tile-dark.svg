@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs>
+    <clipPath id="md-clip"><rect width="512" height="512" rx="116"></rect></clipPath>
+    <radialGradient id="md-g0"><stop offset="0" stop-color="#5E4E7E" stop-opacity="0.85"></stop><stop offset="0.5" stop-color="#5E4E7E" stop-opacity="0.383"></stop><stop offset="1" stop-color="#5E4E7E" stop-opacity="0"></stop></radialGradient><radialGradient id="md-g1"><stop offset="0" stop-color="#00BED6" stop-opacity="0.45"></stop><stop offset="0.5" stop-color="#00BED6" stop-opacity="0.203"></stop><stop offset="1" stop-color="#00BED6" stop-opacity="0"></stop></radialGradient><radialGradient id="md-g2"><stop offset="0" stop-color="#E9D5BE" stop-opacity="0.22"></stop><stop offset="0.5" stop-color="#E9D5BE" stop-opacity="0.099"></stop><stop offset="1" stop-color="#E9D5BE" stop-opacity="0"></stop></radialGradient><radialGradient id="md-g3"><stop offset="0" stop-color="#0069A7" stop-opacity="0.35"></stop><stop offset="0.5" stop-color="#0069A7" stop-opacity="0.158"></stop><stop offset="1" stop-color="#0069A7" stop-opacity="0"></stop></radialGradient>
+    <linearGradient id="md-sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.1"></stop>
+      <stop offset="0.45" stop-color="#fff" stop-opacity="0"></stop>
+    </linearGradient>
+    <filter id="md-lift" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity="0.18"></feDropShadow>
+    </filter></defs>
+  <g clip-path="url(#md-clip)">
+    <rect width="512" height="512" fill="#141019"></rect>
+    <g>
+      <ellipse cx="80" cy="70" rx="315.0" ry="255.0" fill="url(#md-g0)"></ellipse>
+      <ellipse cx="450" cy="460" rx="330.0" ry="270.0" fill="url(#md-g1)"></ellipse>
+      <ellipse cx="440" cy="80" rx="195.0" ry="165.0" fill="url(#md-g2)"></ellipse>
+      <ellipse cx="100" cy="470" rx="255.0" ry="180.0" fill="url(#md-g3)"></ellipse>
+    </g>
+    <rect width="512" height="512" fill="url(#md-sheen)"></rect>
+  </g>
+  <rect x="0.75" y="0.75" width="510.5" height="510.5" rx="115.25" fill="none" stroke="#fff" stroke-opacity="0.1" stroke-width="1.5"></rect><g filter="url(#md-lift)"><g transform="translate(111.5 -63.2) scale(1.12)"><g fill="none" stroke="#FFFFFF" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"><circle cx="70.0" cy="250" r="52"></circle><path d="M122.0 198 V320 A52 52 0 0 1 70.0 372"></path><path d="M188.0 302 V250 A52 52 0 0 1 240.0 198"></path></g><circle cx="240.0" cy="198" r="18.0" fill="#B49CF0"></circle></g></g></svg>

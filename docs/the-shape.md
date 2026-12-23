@@ -4,8 +4,8 @@ The application owns the interface. Vendors plug into it. {.sub}
 
 <figure>
 <div aria-label="Hexagonal diagram: driving adapters on the left call the core; the core calls the AgentRuntime port on the right, implemented by Claude CLI, Codex CLI, AI SDK and fake runtimes; the SessionStore port below." class="diagram" role="img">
-<svg viewbox="0 0 760 360" xmlns="http://www.w3.org/2000/svg">
-<defs><marker id="ah" markerheight="7" markerwidth="7" orient="auto-start-reverse" refx="9" refy="5" viewbox="0 0 10 10"><path class="arrowhead" d="M0 0L10 5L0 10z"></path></marker></defs>
+<svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ah" markerHeight="7" markerWidth="7" orient="auto-start-reverse" refX="9" refY="5" viewBox="0 0 10 10"><path class="arrowhead" d="M0 0L10 5L0 10z"></path></marker></defs>
 <!-- driving -->
 <text class="t-driving" font-size="12" font-weight="600" letter-spacing="1.2" x="20" y="40">DRIVING</text>
 <rect class="s-driving" height="44" rx="8" stroke-width="1.5" width="140" x="20" y="56"></rect>

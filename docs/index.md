@@ -6,6 +6,10 @@ hero:
   name: BYOS agents
   text: with a hexagonal core architecture
   tagline: Run Claude Code and Codex on your own subscription, inside your own app, with the vendors kept at the edge.
+  image:
+    light: /brand/grei-tile-light.svg
+    dark: /brand/grei-tile-dark.svg
+    alt: GREI
   actions:
     - theme: brand
       text: Start reading

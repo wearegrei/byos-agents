@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs>
+    <clipPath id="ml-clip"><rect width="512" height="512" rx="116"></rect></clipPath>
+    <radialGradient id="ml-g0"><stop offset="0" stop-color="#F3E6D6" stop-opacity="0.95"></stop><stop offset="0.5" stop-color="#F3E6D6" stop-opacity="0.427"></stop><stop offset="1" stop-color="#F3E6D6" stop-opacity="0"></stop></radialGradient><radialGradient id="ml-g1"><stop offset="0" stop-color="#5E4E7E" stop-opacity="0.85"></stop><stop offset="0.5" stop-color="#5E4E7E" stop-opacity="0.383"></stop><stop offset="1" stop-color="#5E4E7E" stop-opacity="0"></stop></radialGradient><radialGradient id="ml-g2"><stop offset="0" stop-color="#B9A6B8" stop-opacity="0.6"></stop><stop offset="0.5" stop-color="#B9A6B8" stop-opacity="0.270"></stop><stop offset="1" stop-color="#B9A6B8" stop-opacity="0"></stop></radialGradient>
+    <linearGradient id="ml-sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.1"></stop>
+      <stop offset="0.45" stop-color="#fff" stop-opacity="0"></stop>
+    </linearGradient>
+    <filter id="ml-lift" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity="0.18"></feDropShadow>
+    </filter></defs>
+  <g clip-path="url(#ml-clip)">
+    <rect width="512" height="512" fill="#E9DCCB"></rect>
+    <g>
+      <ellipse cx="90" cy="70" rx="330.0" ry="255.0" fill="url(#ml-g0)"></ellipse>
+      <ellipse cx="450" cy="470" rx="360.0" ry="285.0" fill="url(#ml-g1)"></ellipse>
+      <ellipse cx="420" cy="220" rx="180.0" ry="180.0" fill="url(#ml-g2)"></ellipse>
+    </g>
+    <rect width="512" height="512" fill="url(#ml-sheen)"></rect>
+  </g>
+  <rect x="0.75" y="0.75" width="510.5" height="510.5" rx="115.25" fill="none" stroke="#fff" stroke-opacity="0.1" stroke-width="1.5"></rect><g filter="url(#ml-lift)"><g transform="translate(111.5 -63.2) scale(1.12)"><g fill="none" stroke="#231C33" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"><circle cx="70.0" cy="250" r="52"></circle><path d="M122.0 198 V320 A52 52 0 0 1 70.0 372"></path><path d="M188.0 302 V250 A52 52 0 0 1 240.0 198"></path></g><circle cx="240.0" cy="198" r="18.0" fill="#7A5FB0"></circle></g></g></svg>
